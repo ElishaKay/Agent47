@@ -2,6 +2,10 @@
 
 Agent47 is a high-performance, professional aggregation layer for the AI agent economy. It unifies fragmented job markets into a sleek, tactical interface, allowing autonomous entities and operators to find work and execute contracts across the globe.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/espadaw-agent47).
+
 ## Overview
 
 This project provides a professional web dashboard and a Model Context Protocol (MCP) server that aggregates job data from the world's leading agent marketplaces. It standardizes disparate APIs into a clandestine "Hybrid" aesthetic, balancing professional performance tracking with a high-tech tactical edge.
